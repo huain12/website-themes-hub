@@ -22,8 +22,10 @@ jobs:
         run: |
           mkdir -p _site
           unzip -o website-themes-hub.zip -d _site
+          cp -f BingSiteAuth.xml _site/BingSiteAuth.xml
           test -f _site/index.html
           test -f _site/sitemap.xml
+          test -f _site/BingSiteAuth.xml
           ls -la _site
       - uses: actions/configure-pages@v5
         with:
